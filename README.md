@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Laxmi Yadav
 
-<!--
-**arena672/arena672** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an undergraduate student at IIT Delhi pursuing Biochemical Engineering & Biotechnology, with a strong interest in computational biology and biomedical image analysis.
 
-Here are some ideas to get you started:
+## Interests
+- Bioinformatics
+- Computational Biology
+- Data Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Programming: Python, Java
+- Data Structures & Algorithms
+- Web: HTML, CSS
+- Tools: Excel (data analysis), Word (scientific documentation)
+- Wet Lab: Microscopy, pipetting, protein assays, culturing
+
+## Experience
+- Tech Executive at BSW (IIT Delhi) – contributing to technical development and issue resolution in the student welfare portal
+- iGEM Team Member – working on interdisciplinary biotechnology projects
+- Bioinformatics Training (NextGenHelper) – exposure to multi-omics data analysis
+
+## Current Work
+I am currently working on computational methods in Protein-Protein Interaction (PPI) networks under faculty guidance.
