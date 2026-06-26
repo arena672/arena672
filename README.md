@@ -4,6 +4,8 @@ Undergraduate student in Biotechnology at IIT Delhi with a strong interest in So
 
 I enjoy building intelligent software systems, solving algorithmic problems, and applying computational techniques to real-world challenges.
 
+--- 
+
 ## Skills
 - Programming: Python, Java, SQL, JavaScript, TypeScript
 - Frontend: React.js, HTML, CSS, Tailwind CSS, Streamlit
