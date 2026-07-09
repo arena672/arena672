@@ -28,7 +28,7 @@ I enjoy building intelligent software systems, solving algorithmic problems, and
 
 ---
 
-### Undergraduate Research Project | Prof. Duong, IIT Delhi
+### Undergraduate Research Project | Prof. Duong, UBC, Canada
 
 - Working on **Protein–Protein Interaction (PPI) Network Analysis** using **Cross-Linking Mass Spectrometry (XL-MS)**.
 - Implementing computational workflows for **MGF conversion**, protein database search, and cross-linked peptide identification.
